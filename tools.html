@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tools - SafeBiz Foundation</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f4f6f8}
+header{background:#0a2540;color:white;padding:20px;text-align:center}
+nav{background:#ff7a00;padding:12px;text-align:center}
+nav a{color:white;text-decoration:none;margin:0 10px;font-weight:bold}
+.container{max-width:800px;margin:20px auto;background:white;padding:20px;border-radius:12px}
+textarea{width:100%;height:100px;padding:10px;border-radius:8px;border:1px solid #ccc}
+button{background:#ff7a00;color:white;border:none;padding:12px 20px;border-radius:8px;font-weight:bold;width:100%;margin-top:10px}
+#result{margin-top:15px;padding:15px;border-radius:8px;background:#fff3e0;display:none}
+.btn{display:inline-block;background:#0a2540;color:white;padding:12px 20px;border-radius:8px;text-decoration:none;margin-top:10px}
+footer{background:#0a2540;color:white;text-align:center;padding:15px;margin-top:20px}
+</style>
+</head>
+<body>
+<header><h1>Scam Checker Tool</h1><p>Paste message, we check am</p></header>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="tools.html">Tools</a>
+<a href="report.html">Report Scam</a>
+<a href="contact.html">Contact</a>
+</nav>
+<div class="container">
+<h2>How The Scam Checker Works</h2>
+<p>Scammers use the same tricks again and again. They promise you free money, they rush you to act fast, and they ask you to send money to claim something. Our Scam Checker looks for these common signs in any message you paste. It does not need your personal information, it just reads the message and tells you if it looks risky or safe. It is like having a friend who has seen many scams before, checking the message for you.</p>
+<p>To use it, copy any suspicious message you received on WhatsApp, Instagram, Telegram, or SMS, and paste it in the box below. Click CHECK NOW and you will get an instant result. If it says HIGH RISK, do not send money, do not click any link, and report the sender on our Report page. If it says SAFE, still be careful and verify with a trusted person before you send money.</p>
+
+<h2>Paste Suspicious Message Here</h2>
+<textarea id="msg" placeholder="Example: Congratulations you won $5000, send ₦2000 to claim..."></textarea>
+<button onclick="check()">CHECK NOW</button>
+<div id="result"></div>
+
+<h2>5 Signs Of A Scam</h2>
+<p><b>1. Too Good To Be True:</b> If someone promises to double your money in one day, it is a scam. Real business takes time. <b>2. Urgency:</b> Scammers say "act now or you will lose it" to stop you from thinking. <b>3. Asking For Money First:</b> Real jobs and real prizes never ask you to pay to claim them.</p>
+<p><b>4. Stranger Contact:</b> If a stranger messages you about investment, be careful. <b>5. No Real Address:</b> Fake platforms have no office, no real name, and no CAC registration. Always ask for proof before you trust.</p>
+
+<a href="index.html" class="btn">← Back to Home</a>
+</div>
+<script>
+function check(){
+let t=document.getElementById('msg').value.toLowerCase();
+let r=document.getElementById('result');
+r.style.display='block';
+if(t.includes('won')||t.includes('double')||t.includes('send')&&t.includes('claim')||t.includes('crypto')&&t.includes('double')||t.includes('urgent')){
+r.innerHTML='<b style="color:red">⚠️ HIGH RISK - Looks like SCAM!</b><br>Do not send money. Do not click link. Report it.';
+} else if(t.length<10){ r.innerHTML='Please paste a message first.'; }
+else { r.innerHTML='<b style="color:green">✅ Looks fairly SAFE, but still be careful.</b><br>Always verify before sending money.'; }
+}
+</script>
+<footer>© 2026 SafeBiz Foundation</footer>
+</body>
+</html>
