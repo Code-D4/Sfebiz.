@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tools - SafeBiz Foundation</title>
     <link rel="stylesheet" href="tools.css">
+    <link rel="stylesheet" href="nav.css">
 </head>
 
 <body>
@@ -16,7 +17,7 @@
     <nav class="topnav">
         <div class="nav-top">
             <b>SafeBiz Foundation</b>
-            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+            <button type="button" class="menu-btn" onclick="toggleMenu()" aria-expanded="false" aria-controls="navLinks">☰</button>
         </div>
         <div id="navLinks" class="nav-links">
             <a href="index.html" onclick="toggleMenu()">Home</a>
@@ -46,6 +47,7 @@
 
         <a href="index.html" class="btn">← Back to Home</a>
     </div>
+    <script src="nav.js"></script>
     <script src="tools.js"></script>
     <footer>© 2026 SafeBiz Foundation</footer>
 </body>

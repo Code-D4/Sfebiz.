@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us - SafeBiz Foundation</title>
     <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="nav.css">
 </head>
 
 <body>
@@ -16,7 +17,7 @@
     <nav class="topnav">
         <div class="nav-top">
             <b>SafeBiz Foundation</b>
-            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+            <button type="button" class="menu-btn" onclick="toggleMenu()" aria-expanded="false" aria-controls="navLinks">☰</button>
         </div>
         <div id="navLinks" class="nav-links">
             <a href="index.html" onclick="toggleMenu()">Home</a>
@@ -51,6 +52,7 @@
         <a href="index.html" class="btn">← Back to Home</a>
     </div>
     <footer>© 2026 SafeBiz Foundation | Jos, Nigeria</footer>
+    <script src="nav.js"></script>
 </body>
 
 </html>

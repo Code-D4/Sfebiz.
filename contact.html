@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact - SafeBiz Foundation</title>
     <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="nav.css">
 </head>
 
 <body>
@@ -13,11 +14,10 @@
         <h1>Contact Us</h1>
         <p>We dey here for you</p>
     </header>
-    <nav>
-        <nav class="topnav">
+    <nav class="topnav">
             <div class="nav-top">
                 <b>SafeBiz Foundation</b>
-                <button class="menu-btn" onclick="toggleMenu()">☰</button>
+                <button type="button" class="menu-btn" onclick="toggleMenu()" aria-expanded="false" aria-controls="navLinks">☰</button>
             </div>
             <div id="navLinks" class="nav-links">
                 <a href="index.html" onclick="toggleMenu()">Home</a>
@@ -28,8 +28,8 @@
                 <a href="contact.html" onclick="toggleMenu()">Contact</a>
                 <button onclick="togglePidgin()" style="padding:8px 12px;font-size:13px;background:#FFC107;color:#000;border:none;border-radius:6px;cursor:pointer;margin:8px">Pidgin / English</button>
             </div>
-        </nav>
-        <div class="container">
+    </nav>
+    <div class="container">
             <h2>Talk To Us</h2>
             <p>Do you have a suspicious message you want us to check? Did someone promise you a job or investment and you are not sure? Do you want to join our free lectures, become a VIP member, or partner with us? We are here to help. Don't keep your worries
                 to yourself. Send us a message and we will reply as soon as we can. It is always better to ask before you send money than to cry after you send money.</p>
@@ -54,6 +54,7 @@
             <br><a href="index.html" class="btn btn2">← Back to Home</a>
         </div>
         <footer>© 2026 SafeBiz Foundation</footer>
+    <script src="nav.js"></script>
 </body>
 
 </html>
