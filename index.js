@@ -1,4 +1,4 @@
-<script>
+
 function toggleMenu(){
 var links = document.getElementById("navLinks");
 links.classList.toggle("show");
@@ -102,4 +102,3 @@ document.getElementById("payResult").innerHTML = "Thank you "+name+"! You chose 
 document.getElementById("payResult").innerHTML = "Thank you "+name+"! You chose Pay On Arrival. Come early with your payment for your "+type+" seat.";
 }
 }
-</script>
