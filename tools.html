@@ -10,10 +10,6 @@
 </head>
 
 <body>
-    <header>
-        <h1>Scam Checker Tool</h1>
-        <p>Paste message, we check am</p>
-    </header>
     <nav class="topnav">
         <div class="nav-top">
             <b>SafeBiz Foundation</b>
@@ -29,6 +25,10 @@
             <button onclick="togglePidgin()" style="padding:8px 12px;font-size:13px;background:#FFC107;color:#000;border:none;border-radius:6px;cursor:pointer;margin:8px">Pidgin / English</button>
         </div>
     </nav>
+    <header>
+        <h1>Scam Checker Tool</h1>
+        <p>Paste a message and let us check if it looks suspicious.</p>
+    </header>
     <div class="container">
         <h2>How The Scam Checker Works</h2>
         <p>Scammers use the same tricks again and again. They promise you free money, they rush you to act fast, and they ask you to send money to claim something. Our Scam Checker looks for these common signs in any message you paste. It does not need your
@@ -37,8 +37,9 @@
             report the sender on our Report page. If it says SAFE, still be careful and verify with a trusted person before you send money.</p>
 
         <h2>Paste Suspicious Message Here</h2>
+        <label for="msg" class="sr-only">Suspicious message</label>
         <textarea id="msg" placeholder="Example: Congratulations you won $5000, send ₦2000 to claim..."></textarea>
-        <button onclick="check()">CHECK NOW</button>
+        <button type="button" onclick="check()">CHECK NOW</button>
         <div id="result"></div>
 
         <h2>5 Signs Of A Scam</h2>
